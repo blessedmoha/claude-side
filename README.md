@@ -2,19 +2,7 @@
 
 A small side panel for Claude Code that runs in any terminal. It was made for Zed, which has no usage bar, agent list or suggested replies.
 
-```
- USAGE                           4s ago
- Session (5hr)                      79%
- ██████████████████████████████░░░░░░░░
- resets 11:40 PM (1h 29m)
-
- AGENTS (1)
- ● Update the test suite             4m
-
- SUGGESTED REPLY
- yes, run the tests
- press c to copy
-```
+![The panel with usage bars, eight running agents and a suggested reply](screenshot.png)
 
 Unofficial. Not made or endorsed by Anthropic or Zed.
 
